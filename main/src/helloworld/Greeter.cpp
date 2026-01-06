@@ -3,5 +3,5 @@ using namespace std;
 
 class Greeter {
   public:
-    string word { "hi" };
+    string word { "bye" };
 };
