@@ -1,0 +1,30 @@
+{
+    "configurations": [
+        {
+            "name": "Run",
+            "includePath": [
+                "${workspaceFolder}/main/src/**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "C:/msys64/ucrt64/bin/g++.exe"
+        },
+        {
+            "name": "RunTests",
+            "includePath": [
+                "${workspaceFolder}/test/src/**",
+                "${workspaceFolder}/main/src/**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "C:/msys64/ucrt64/bin/g++.exe"
+        }
+    ],
+    "version": 4
+}
